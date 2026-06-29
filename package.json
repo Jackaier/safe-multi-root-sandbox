@@ -1,0 +1,36 @@
+{
+  "name": "@jackaier/safe-multi-root-sandbox",
+  "version": "0.1.0",
+  "description": "Multi-root filesystem sandbox with prefix-attack defense. Designed for code-and-state AI agent runtimes where the agent must reach two or more sibling directories without being able to escape either.",
+  "main": "src/index.js",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:watch": "node --test --watch test/*.test.js"
+  },
+  "keywords": [
+    "sandbox",
+    "filesystem",
+    "security",
+    "path-traversal",
+    "prefix-attack",
+    "ai-agent",
+    "tool-safety"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:Jackaier/safe-multi-root-sandbox.git"
+  }
+}
